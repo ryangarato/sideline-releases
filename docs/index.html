@@ -42,8 +42,9 @@
       overflow-x: hidden;
     }
     a { color: inherit; text-decoration: none; }
-    img { max-width: 100%; display: block; }
+    img { max-width: 100%; height: auto; display: block; }
     .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 24px; }
+    .wrap.wide { max-width: 1320px; }
 
     /* Background: soft glows and a faint dot grid */
     .bg {
@@ -114,7 +115,7 @@
     .fine span { display: inline-flex; align-items: center; gap: 6px; }
     .fine svg { width: 14px; height: 14px; color: var(--green); }
 
-    .shot-hero { position: relative; margin: 64px auto 0; max-width: 1100px; }
+    .shot-hero { position: relative; margin: 64px auto 0; max-width: 1180px; }
     .shot-hero::before {
       content: ""; position: absolute; inset: 10% 8% -4%; z-index: -1;
       background: radial-gradient(closest-side, rgba(59, 130, 246, 0.45), transparent);
@@ -156,9 +157,9 @@
     .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
 
     /* Spotlights */
-    .spot { display: grid; grid-template-columns: 1fr 1.25fr; gap: 56px; align-items: center; margin-bottom: 120px; }
+    .spot { display: grid; grid-template-columns: minmax(280px, 0.72fr) 1.6fr; gap: 48px; align-items: center; margin-bottom: 120px; }
     .spot:last-child { margin-bottom: 0; }
-    .spot.flip { grid-template-columns: 1.25fr 1fr; }
+    .spot.flip { grid-template-columns: 1.6fr minmax(280px, 0.72fr); }
     .spot.flip .copy { order: 2; }
     .spot .copy p { color: var(--muted); font-size: 17px; }
     .ticks { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 12px; }
@@ -192,7 +193,7 @@
       padding: 8px 16px; border-radius: 999px; font: inherit; font-size: 14px; cursor: pointer;
     }
     .tab[aria-selected="true"] { background: rgba(59, 130, 246, 0.18); color: var(--text); border-color: rgba(96, 165, 250, 0.45); }
-    .gallery { max-width: 1050px; margin: 0 auto; }
+    .gallery { max-width: 1180px; margin: 0 auto; }
     .gallery img { width: 100%; }
 
     /* FAQ */
@@ -220,6 +221,16 @@
     footer .wrap { display: flex; justify-content: space-between; gap: 24px; flex-wrap: wrap; border-top: 1px solid rgba(255, 255, 255, 0.06); padding-top: 32px; }
     footer a:hover { color: var(--text); }
     footer .links { display: flex; gap: 20px; }
+
+    /* Click a screenshot to see it full size */
+    .frame img { cursor: zoom-in; }
+    .lightbox {
+      position: fixed; inset: 0; z-index: 50; display: none; place-items: center; padding: 3vw;
+      background: rgba(3, 6, 14, 0.88); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); cursor: zoom-out;
+    }
+    .lightbox.open { display: grid; }
+    .lightbox img { max-width: 100%; max-height: 100%; width: auto; border-radius: 14px; box-shadow: 0 30px 100px rgba(0, 0, 0, 0.8); }
+    .zoom-hint { text-align: center; color: var(--dim); font-size: 13px; margin-top: 14px; }
 
     /* Reveal on scroll */
     .reveal { opacity: 0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
@@ -347,7 +358,7 @@
 
     <!-- Spotlights -->
     <section>
-      <div class="wrap">
+      <div class="wrap wide">
         <div class="spot reveal">
           <div class="copy">
             <div class="kicker">Updates</div>
@@ -407,6 +418,7 @@
           <button class="tab" role="tab" aria-selected="false" data-src="assets/settings.png" data-alt="Settings screen">Settings</button>
         </div>
         <div class="gallery frame reveal"><img id="gallery-img" src="assets/updates.png" alt="Updates screen" width="1600" height="1000"></div>
+        <p class="zoom-hint">Click any screenshot to see it full size.</p>
       </div>
     </section>
 
@@ -489,6 +501,8 @@
     </section>
   </main>
 
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Screenshot"><img alt=""></div>
+
   <footer>
     <div class="wrap">
       <span>© <span id="year">2026</span> Ryan Garato · Sideline is not affiliated with Google or Amazon.</span>
@@ -525,6 +539,19 @@
         img.alt = tab.dataset.alt;
       }),
     );
+
+    // Full-size screenshots.
+    const box = document.getElementById("lightbox");
+    const boxImg = box.querySelector("img");
+    document.querySelectorAll(".frame img").forEach((im) =>
+      im.addEventListener("click", () => {
+        boxImg.src = im.currentSrc || im.src;
+        boxImg.alt = im.alt;
+        box.classList.add("open");
+      }),
+    );
+    box.addEventListener("click", () => box.classList.remove("open"));
+    document.addEventListener("keydown", (e) => e.key === "Escape" && box.classList.remove("open"));
 
     // Gentle reveal on scroll.
     const io = new IntersectionObserver(
