@@ -79,8 +79,18 @@
   </tr>
   <tr>
     <td colspan="2" valign="top">
-      <h3>🗄 Back up and restore <sup>New</sup></h3>
+      <h3>🗄 Back up and restore</h3>
       Copy any app on your TV to your Mac and restore it later, onto the same TV or another one, even if it has disappeared from its source. Split apps are handled, and backed-up apps appear in Discover and Updates as their own source. (App data such as sign-ins isn't included: Android needs root for that.)
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>📋 Set up a new TV <sup>New</sup></h3>
+      Copy a TV's apps and settings into a setup, then apply it to another TV: review the plan, then watch each step. Apps come from your backups first, then your sources; store-only apps open on the TV for a one-click install. Export setups to share them.
+    </td>
+    <td valign="top">
+      <h3>✨ Clean up <sup>New</sup></h3>
+      See every app by size and clear all caches in one click. Turn off preinstalled apps you don't use from a list tagged Safe, Optional and Expert. They're turned off, never uninstalled, and the TV's essentials are never offered.
     </td>
   </tr>
 </table>
@@ -106,6 +116,10 @@
   <img src="docs/assets/backups.png" alt="Backups: TV apps backed up to the Mac, ready to restore" width="49%">
   <img src="docs/assets/backup-dialog.png" alt="Choosing which apps to back up from a TV" width="49%">
 </p>
+<p align="center">
+  <img src="docs/assets/setup-done.png" alt="Setups: a TV set up in one go, two apps installed and three already there" width="49%">
+  <img src="docs/assets/cleanup-storage.png" alt="Clean up: free space and apps by size" width="49%">
+</p>
 
 ## Getting started
 
@@ -130,6 +144,8 @@
 | **Local folder** | A folder of APKs on your Mac, or drag one onto the window. |
 
 ## FAQ
+
+**Sideline can't find my TV.** Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy & Security → Local Network and allow Sideline.
 
 <details>
 <summary><strong>Does it need root, or a USB cable?</strong></summary>
