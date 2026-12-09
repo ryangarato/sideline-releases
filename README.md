@@ -69,12 +69,18 @@
   </tr>
   <tr>
     <td valign="top">
-      <h3>🎛 Menu-bar remote <sup>New</sup></h3>
+      <h3>🎛 Menu-bar remote</h3>
       Click the menu-bar icon or press <kbd>⌥</kbd><kbd>⌘</kbd><kbd>R</kbd> for a panel with what's playing (play, pause, skip), a remote with volume and power, your pinned apps and Update all, without opening the window.
     </td>
     <td valign="top">
-      <h3>📝 What's new, and you decide <sup>New</sup></h3>
+      <h3>📝 What's new, and you decide</h3>
       Read the release notes before you update, from F-Droid or the developer's GitHub release. Skip a version, ignore an app, choose which source it updates from, set auto-update per app, and see what was installed when.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🗄 Back up and restore <sup>New</sup></h3>
+      Copy any app on your TV to your Mac and restore it later, onto the same TV or another one, even if it has disappeared from its source. Split apps are handled, and backed-up apps appear in Discover and Updates as their own source. (App data such as sign-ins isn't included: Android needs root for that.)
     </td>
   </tr>
 </table>
@@ -95,6 +101,10 @@
 <p align="center">
   <img src="docs/assets/settings.png" alt="Settings: background checks, notifications and sources" width="49%">
   <img src="docs/assets/installed.png" alt="Installed: every app on the TV with its real icon" width="49%">
+</p>
+<p align="center">
+  <img src="docs/assets/backups.png" alt="Backups: TV apps backed up to the Mac, ready to restore" width="49%">
+  <img src="docs/assets/backup-dialog.png" alt="Choosing which apps to back up from a TV" width="49%">
 </p>
 
 ## Getting started

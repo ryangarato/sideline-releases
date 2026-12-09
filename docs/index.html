@@ -349,9 +349,9 @@
             <p>Checksums on every download, signer checks on updates, and an app notarized by Apple.</p>
           </div>
           <div class="card reveal">
-            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M12 12v6"/><path d="m15 15-3-3-3 3"/></svg></div>
-            <h3>Drag &amp; drop APKs</h3>
-            <p>Drop an APK on the window to install it, or use a folder of APKs as a source.</p>
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div>
+            <h3>Back up &amp; restore</h3>
+            <p>Keep a copy of any app on your Mac and put it back, or onto another TV, whenever you like.</p>
           </div>
           <div class="card reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18"/><path d="M14 12h4v6h-4z"/></svg></div>
@@ -425,6 +425,21 @@
 
         <div class="spot flip reveal">
           <div class="copy">
+            <div class="kicker">Backups</div>
+            <h2>Keep a copy of every app.</h2>
+            <p>Back up the apps on your TV to your Mac in a couple of clicks, then restore them any time, even if an app disappears from its store.</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Restore onto the same TV, or set up another one with the same apps</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Handles apps split into several files, like most Play Store apps</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Warns before replacing a newer version, which would delete the app's data</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Backed-up apps show up in Discover and Updates as their own source</li>
+            </ul>
+          </div>
+          <div class="frame"><img src="assets/backups-crop.png" alt="Backups screen listing four TV apps backed up from Bedroom TV, one ready to restore" loading="lazy" width="1600" height="545"></div>
+        </div>
+
+        <div class="spot reveal">
+          <div class="copy">
             <div class="kicker">Devices &amp; Tools</div>
             <h2>Your whole TV, from your desk.</h2>
             <p>See every app with its real icon, version and where it came from. Open, stop or uninstall apps, grab screenshots, move files and restart. All from your desk.</p>
@@ -451,6 +466,7 @@
           <button class="tab" role="tab" aria-selected="false" data-src="assets/menubar.png" data-alt="Menu-bar panel">Menu bar</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/discover.png" data-alt="Discover screen">Discover</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/installed.png" data-alt="Installed apps screen">Installed</button>
+          <button class="tab" role="tab" aria-selected="false" data-src="assets/backups.png" data-alt="Backups screen">Backups</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/devices.png" data-alt="Devices screen">Devices</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/tools.png" data-alt="Tools screen">Tools</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/settings.png" data-alt="Settings screen">Settings</button>
@@ -518,6 +534,7 @@
           <details class="reveal"><summary>Does it need root or a USB cable?</summary><p>No. Sideline uses Android's built-in ADB over your Wi-Fi network. Nothing on your TV changes beyond the apps you choose to install.</p></details>
           <details class="reveal"><summary>Why can't some Play Store apps update from F-Droid?</summary><p>Android only installs an update signed by the same developer as the installed app. F-Droid builds many apps itself, so its versions are signed differently. Sideline explains this, remembers it, and prefers sources where developers sign their own builds.</p></details>
           <details class="reveal"><summary>Is it safe?</summary><p>Sideline is signed with a Developer ID and notarized by Apple. Downloads are verified against their published checksums, and Sideline's own updates are signature-checked before they install. It runs entirely on your Mac, with no accounts and no telemetry.</p></details>
+          <details class="reveal"><summary>Do backups include my sign-ins and settings?</summary><p>No. Backups keep the app itself, so you can reinstall it on any TV, but not its data (sign-ins, settings, watch history). Android only lets you copy app data on rooted devices, which Sideline doesn't need or ask for.</p></details>
           <details class="reveal"><summary>Which TVs work?</summary><p>Anything running Android TV, Google TV or Fire OS with developer options: Sony, TCL, Hisense, Philips, Chromecast with Google TV, Nvidia Shield, every Fire TV Stick and Cube, and most Android TV boxes.</p></details>
           <details class="reveal"><summary>How much does it cost?</summary><p>Nothing. Sideline is free.</p></details>
         </div>
