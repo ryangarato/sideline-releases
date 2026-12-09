@@ -1,11 +1,151 @@
-# Sideline
+<p align="center">
+  <img src="docs/assets/banner.png" alt="Sideline: keep the apps on your Android TV, Google TV and Fire TV up to date, right from your Mac" width="100%">
+</p>
 
-Sideline is a Mac app that keeps the apps on your Android TV, Google TV and Fire TV up to date over ADB.
+<p align="center">
+  <a href="https://github.com/ryangarato/sideline-releases/releases/latest"><img src="https://img.shields.io/github/v/release/ryangarato/sideline-releases?label=Download&style=for-the-badge&logo=apple&logoColor=white&color=2563eb" alt="Download the latest release"></a>
+</p>
 
-## Download
+<p align="center">
+  <img src="https://img.shields.io/badge/macOS-12%2B-111827?style=flat-square&logo=apple&logoColor=white" alt="macOS 12 or later">
+  <img src="https://img.shields.io/badge/Apple%20Silicon%20%2B%20Intel-universal-111827?style=flat-square" alt="Universal app">
+  <img src="https://img.shields.io/badge/Notarized%20by%20Apple-✓-16a34a?style=flat-square" alt="Notarized by Apple">
+  <img src="https://img.shields.io/github/downloads/ryangarato/sideline-releases/total?style=flat-square&color=111827&label=downloads" alt="Downloads">
+</p>
 
-Get the latest **Sideline_*.dmg** from [Releases](https://github.com/ryangarato/sideline-releases/releases/latest), open it and drag Sideline to Applications. It runs on Apple Silicon and Intel Macs (macOS 12 or later).
+<p align="center">
+  <a href="https://ryangarato.github.io/sideline-releases/"><strong>Website</strong></a> ·
+  <a href="https://github.com/ryangarato/sideline-releases/releases/latest"><strong>Download</strong></a> ·
+  <a href="#getting-started"><strong>Getting started</strong></a> ·
+  <a href="#faq"><strong>FAQ</strong></a>
+</p>
 
-Once installed, Sideline updates itself: it offers new versions when they're published (About → Check for updates).
+---
 
-This repository only holds release downloads and the update feed (`latest.json`). The app's source code is private.
+**Sideline** is a Mac app for everyone with an Android-powered TV. It finds your TVs on the network, shows every app on them with its real name and icon, checks your favourite sources for newer versions, and installs updates and new apps over ADB, with no cables and no command line.
+
+## Features
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📺 Finds your TVs</h3>
+      Scans your network for TVs with ADB or Wireless debugging turned on, pairs with a code, and remembers them, even when Wireless debugging picks a new port after a restart.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⬆️ One-click updates</h3>
+      Compares every app on your TV with your sources and offers the newest version that actually runs on it (CPU and Android version). Update one app or all of them, with live progress.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🧭 Discover new apps</h3>
+      Browse thousands of apps from F-Droid, IzzyOnDroid and GitHub. TV apps come first, and popular projects like SmartTube, Jellyfin and Moonlight are one click away.
+    </td>
+    <td valign="top">
+      <h3>🔔 Works in the background</h3>
+      Checks your TVs on a schedule from the menu bar, sends a Mac notification when updates arrive, and can install them for you automatically.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🗂 Manage installed apps</h3>
+      Real names and icons read straight from each app. Open, force stop, clear data or uninstall, and see where every app came from.
+    </td>
+    <td valign="top">
+      <h3>🛠 Handy device tools</h3>
+      A remote control you can drive with your keyboard, screenshots, file transfer in both directions, restart, and an advanced shell when you need it.
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🔐 Safe by design</h3>
+      Every download is checked against its published checksum, and updates signed by a different developer are flagged before they can fail. Sideline itself is signed and notarized by Apple.
+    </td>
+    <td valign="top">
+      <h3>📦 Drag and drop APKs</h3>
+      Drop an APK on the window to install it, or point Sideline at a folder of APKs and it treats them as another update source.
+    </td>
+  </tr>
+</table>
+
+## Screenshots
+
+<p align="center">
+  <img src="docs/assets/updates.png" alt="Updates: newer versions of four TV apps from F-Droid, ready to install" width="49%">
+  <img src="docs/assets/discover.png" alt="Discover: TV apps from F-Droid and popular GitHub projects" width="49%">
+</p>
+<p align="center">
+  <img src="docs/assets/devices.png" alt="Devices: two connected TVs with model, Android version and storage" width="49%">
+  <img src="docs/assets/tools.png" alt="Tools: remote control, screenshots, files and power" width="49%">
+</p>
+<p align="center">
+  <img src="docs/assets/settings.png" alt="Settings: background checks, notifications and sources" width="49%">
+  <img src="docs/assets/installed.png" alt="Installed: every app on the TV with its real icon" width="49%">
+</p>
+
+## Getting started
+
+1. **Download** the latest `Sideline_*.dmg` from [Releases](https://github.com/ryangarato/sideline-releases/releases/latest), open it and drag **Sideline** to Applications.
+2. **Turn on ADB on your TV:**
+
+   | TV | Steps |
+   |---|---|
+   | **Fire TV** | Settings → My Fire TV → About → select the device name 7 times. Then Settings → My Fire TV → Developer options → turn on **ADB debugging**. |
+   | **Google TV / Android TV** | Settings → System → About → select **Android TV OS build** 7 times. Then Settings → System → Developer options → turn on **USB debugging** and **Wireless debugging**. |
+
+3. **Connect:** open Sideline, click **Scan** (or **Add device**), and choose **Allow** when your TV asks.
+4. **Update:** open **Updates** and click **Update all**. That's it.
+
+## Where apps come from
+
+| Source | What it's for |
+|---|---|
+| **F-Droid** | The open-source app catalog, verified and checksummed. On by default. |
+| **IzzyOnDroid** | A large F-Droid-style catalog that often carries developers' own builds. One switch in Settings. |
+| **GitHub Releases** | Follow any project that publishes APKs, such as SmartTube, TizenTube or Jellyfin. Sideline reads just the bits it needs, so checks take about a second. |
+| **Local folder** | A folder of APKs on your Mac, or drag one onto the window. |
+
+## FAQ
+
+<details>
+<summary><strong>Does it need root, or a USB cable?</strong></summary>
+<br>
+No. Sideline uses Android's built-in ADB over your Wi-Fi network. Nothing on your TV is modified beyond installing the apps you choose.
+</details>
+
+<details>
+<summary><strong>Why can't some Play Store apps be updated from F-Droid?</strong></summary>
+<br>
+Android only installs an update if it's signed by the same developer as the installed app. F-Droid builds many apps itself, so its versions are signed differently. Sideline explains this, remembers it, and prefers sources where the developer signs their own builds.
+</details>
+
+<details>
+<summary><strong>Is it safe?</strong></summary>
+<br>
+Sideline is signed with a Developer ID and notarized by Apple. Downloads are verified against the checksums their source publishes, and Sideline's own updates are signed and checked before they're installed. Everything runs locally on your Mac: there are no accounts and no telemetry.
+</details>
+
+<details>
+<summary><strong>How does Sideline update itself?</strong></summary>
+<br>
+It checks this repository once a day (or when you choose <em>About → Check for updates</em>), downloads the new version, verifies its signature and restarts.
+</details>
+
+<details>
+<summary><strong>Which TVs work?</strong></summary>
+<br>
+Anything running Android TV, Google TV or Fire OS with developer options: Sony, TCL, Hisense, Philips, Chromecast with Google TV, Nvidia Shield, every Fire TV Stick and Cube, and most Android TV boxes.
+</details>
+
+## System requirements
+
+- macOS 12 Monterey or later, on Apple Silicon or Intel
+- A TV or box running Android TV, Google TV or Fire OS, on the same network as your Mac
+
+---
+
+<p align="center">
+  <img src="docs/assets/icon.png" alt="" width="64"><br>
+  <sub>This repository hosts Sideline's downloads and its update feed (<code>latest.json</code>). The app's source code is private.</sub>
+</p>
