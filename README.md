@@ -67,12 +67,25 @@
       Drop an APK on the window to install it, or point Sideline at a folder of APKs and it treats them as another update source.
     </td>
   </tr>
+  <tr>
+    <td valign="top">
+      <h3>🎛 Menu-bar remote <sup>New</sup></h3>
+      Click the menu-bar icon or press <kbd>⌥</kbd><kbd>⌘</kbd><kbd>R</kbd> for a panel with what's playing (play, pause, skip), a remote with volume and power, your pinned apps and Update all, without opening the window.
+    </td>
+    <td valign="top">
+      <h3>📝 What's new, and you decide <sup>New</sup></h3>
+      Read the release notes before you update, from F-Droid or the developer's GitHub release. Skip a version, ignore an app, choose which source it updates from, set auto-update per app, and see what was installed when.
+    </td>
+  </tr>
 </table>
 
 ## Screenshots
 
 <p align="center">
-  <img src="docs/assets/updates.png" alt="Updates: newer versions of four TV apps from F-Droid, ready to install" width="49%">
+  <img src="docs/assets/menubar.png" alt="The menu-bar panel: now playing, a remote, pinned apps and Update all" width="98%">
+</p>
+<p align="center">
+  <img src="docs/assets/updates.png" alt="Updates: TV apps ready to update, with the release notes of one opened and a log of recent installs" width="49%">
   <img src="docs/assets/discover.png" alt="Discover: TV apps from F-Droid and popular GitHub projects" width="49%">
 </p>
 <p align="center">

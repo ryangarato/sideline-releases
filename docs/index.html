@@ -224,6 +224,7 @@
 
     /* Click a screenshot to see it full size */
     .frame img { cursor: zoom-in; }
+    .frame.square { max-width: 560px; justify-self: center; width: 100%; }
     .lightbox {
       position: fixed; inset: 0; z-index: 50; display: none; place-items: center; padding: 3vw;
       background: rgba(3, 6, 14, 0.88); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); cursor: zoom-out;
@@ -352,6 +353,26 @@
             <h3>Drag &amp; drop APKs</h3>
             <p>Drop an APK on the window to install it, or use a folder of APKs as a source.</p>
           </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 8h18"/><path d="M14 12h4v6h-4z"/></svg></div>
+            <h3>Menu-bar remote</h3>
+            <p>Click the menu-bar icon or press ⌥⌘R for a remote, volume and power, without opening the window.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m10 8 6 4-6 4Z"/></svg></div>
+            <h3>Now playing</h3>
+            <p>See what's on and how far in, skip or pause, and open your favourite apps in one click.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5Z"/><path d="M14 2v6h6"/><path d="M8 13h8"/><path d="M8 17h5"/></svg></div>
+            <h3>What's new, first</h3>
+            <p>Read the release notes before you update, straight from F-Droid or the developer's GitHub release.</p>
+          </div>
+          <div class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21v-7"/><path d="M4 10V3"/><path d="M12 21v-9"/><path d="M12 8V3"/><path d="M20 21v-5"/><path d="M20 12V3"/><path d="M2 14h4"/><path d="M10 8h4"/><path d="M18 16h4"/></svg></div>
+            <h3>You decide</h3>
+            <p>Skip a version, ignore an app, pick its source or auto-update it on its own, and see what was installed when.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -363,17 +384,33 @@
           <div class="copy">
             <div class="kicker">Updates</div>
             <h2>Sideloaded apps, finally up to date.</h2>
-            <p>Sideline compares every app on your TV with F-Droid, IzzyOnDroid, the GitHub projects you follow and your own APK folder.</p>
+            <p>Sideline compares every app on your TV with F-Droid, IzzyOnDroid, the GitHub projects you follow and your own APK folder, and shows you what's new before you update.</p>
             <ul class="ticks">
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Only offers builds that run on your TV's CPU and Android version</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Verifies every download against its published checksum</li>
               <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Explains signature mismatches instead of failing silently</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Skip a version, ignore an app or choose where it updates from</li>
             </ul>
           </div>
-          <div class="frame"><img src="assets/updates-crop.png" alt="Updates screen with four TV apps ready to update" loading="lazy" width="1600" height="560"></div>
+          <div class="frame"><img src="assets/updates-crop.png" alt="Updates screen with TV apps ready to update and the release notes of one opened" loading="lazy" width="1600" height="728"></div>
         </div>
 
         <div class="spot flip reveal">
+          <div class="copy">
+            <div class="kicker">Menu bar</div>
+            <h2>Your TV, one click from the menu bar.</h2>
+            <p>Click Sideline's menu-bar icon, or press ⌥⌘R anywhere, for a little panel that does the everyday things without opening the app.</p>
+            <ul class="ticks">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>What's playing, how far in, and play, pause and skip</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>A remote with volume and power that also works from your keyboard</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Pin your favourite apps and open them on the TV in one click</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Switch TVs and update everything from the same place</li>
+            </ul>
+          </div>
+          <div class="frame square"><img src="assets/menubar-crop.png" alt="Sideline's menu-bar panel showing now playing, a remote and pinned apps" loading="lazy" width="1000" height="1000"></div>
+        </div>
+
+        <div class="spot reveal">
           <div class="copy">
             <div class="kicker">Discover</div>
             <h2>The best TV apps, one click away.</h2>
@@ -386,7 +423,7 @@
           <div class="frame"><img src="assets/discover.png" alt="Discover screen" loading="lazy" width="1600" height="1000"></div>
         </div>
 
-        <div class="spot reveal">
+        <div class="spot flip reveal">
           <div class="copy">
             <div class="kicker">Devices &amp; Tools</div>
             <h2>Your whole TV, from your desk.</h2>
@@ -411,6 +448,7 @@
         </div>
         <div class="tabs" role="tablist" aria-label="Screens">
           <button class="tab" role="tab" aria-selected="true" data-src="assets/updates.png" data-alt="Updates screen">Updates</button>
+          <button class="tab" role="tab" aria-selected="false" data-src="assets/menubar.png" data-alt="Menu-bar panel">Menu bar</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/discover.png" data-alt="Discover screen">Discover</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/installed.png" data-alt="Installed apps screen">Installed</button>
           <button class="tab" role="tab" aria-selected="false" data-src="assets/devices.png" data-alt="Devices screen">Devices</button>
