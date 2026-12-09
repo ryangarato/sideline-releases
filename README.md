@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ryangarato.github.io/sideline-releases/"><strong>Website</strong></a> ·
+  <a href="https://ryan.stream/sideline-releases/"><strong>Website</strong></a> ·
   <a href="https://github.com/ryangarato/sideline-releases/releases/latest"><strong>Download</strong></a> ·
   <a href="#getting-started"><strong>Getting started</strong></a> ·
   <a href="#faq"><strong>FAQ</strong></a>
