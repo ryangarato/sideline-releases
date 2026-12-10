@@ -151,7 +151,7 @@
 
 ## FAQ
 
-**Sideline can't find my TV.** Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy & Security → Local Network and allow Sideline. If the Android SDK or Android Studio started adb first, Sideline offers to restart it so it can use the network itself.
+**Sideline can't find my TV.** Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy & Security → Local Network and allow Sideline. If the Android SDK or Android Studio started adb first, Sideline offers to restart it so it can use the network itself. If the TV asks whether to allow this Mac, choose Allow and tick "Always allow".
 
 <details>
 <summary><strong>Does it need root, or a USB cable?</strong></summary>
