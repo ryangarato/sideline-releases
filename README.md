@@ -116,7 +116,7 @@
 </p>
 <p align="center">
   <img src="docs/assets/settings.png" alt="Settings: background checks, safe automatic updates and a verified F-Droid repository" width="49%">
-  <img src="docs/assets/installed.png" alt="Installed: every app on the TV with its real icon" width="49%">
+  <img src="docs/assets/installed.png" alt="Installed: every app on the TV with its real icon and size" width="49%">
 </p>
 <p align="center">
   <img src="docs/assets/backups.png" alt="Backups: TV apps backed up to the Mac, ready to restore" width="49%">
