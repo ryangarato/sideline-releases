@@ -44,13 +44,13 @@
     </td>
     <td valign="top">
       <h3>🔔 Works in the background</h3>
-      Checks your TVs on a schedule from the menu bar, sends a Mac notification when updates arrive, and can install them for you automatically.
+      Checks your TVs on a schedule from the menu bar, sends a Mac notification when updates arrive, and can install them for you automatically: only on TVs you saved, a few at a time, and never from a different developer or a new source.
     </td>
   </tr>
   <tr>
     <td valign="top">
       <h3>🗂 Manage installed apps</h3>
-      Real names and icons read straight from each app. Open, force stop, clear data or uninstall, and see where every app came from.
+      Real names and icons read straight from each app, with how much room each one takes (sort by size to find the biggest). Open, force stop, clear data or uninstall, and see where every app came from.
     </td>
     <td valign="top">
       <h3>🛠 Handy device tools</h3>
