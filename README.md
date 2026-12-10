@@ -111,11 +111,11 @@
   <img src="docs/assets/discover.png" alt="Discover: TV apps from F-Droid and popular GitHub projects" width="49%">
 </p>
 <p align="center">
-  <img src="docs/assets/devices.png" alt="Devices: two connected TVs with model, Android version and storage" width="49%">
+  <img src="docs/assets/devices.png" alt="Devices: a Fire TV Stick and a Google TV, with model, system and storage" width="49%">
   <img src="docs/assets/tools.png" alt="Tools: remote control, screenshots, files and power" width="49%">
 </p>
 <p align="center">
-  <img src="docs/assets/settings.png" alt="Settings: background checks, notifications and sources" width="49%">
+  <img src="docs/assets/settings.png" alt="Settings: background checks, safe automatic updates and a verified F-Droid repository" width="49%">
   <img src="docs/assets/installed.png" alt="Installed: every app on the TV with its real icon" width="49%">
 </p>
 <p align="center">
