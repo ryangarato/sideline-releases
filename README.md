@@ -60,7 +60,7 @@
   <tr>
     <td valign="top">
       <h3>🔐 Safe by design</h3>
-      Downloads use secure (https) connections only, every F-Droid download is checked against its published checksum, and the developer of an update is checked before it installs over an app. Sideline itself is signed and notarized by Apple.
+      F-Droid repositories are checked against their signing keys, downloads use secure (https) connections only, every F-Droid download is checked against its published checksum, and the developer of an update is checked before it installs over an app. Sideline itself is signed and notarized by Apple.
     </td>
     <td valign="top">
       <h3>📦 Drag and drop APKs</h3>
@@ -144,14 +144,14 @@
 
 | Source | What it's for |
 |---|---|
-| **F-Droid** | The open-source app catalog, verified and checksummed. On by default. |
+| **F-Droid** | The open-source app catalog, checked against its signing key and checksummed. On by default. |
 | **IzzyOnDroid** | A large F-Droid-style catalog that often carries developers' own builds. One switch in Settings. |
 | **GitHub Releases** | Follow any project that publishes APKs, such as SmartTube, TizenTube or Jellyfin. Sideline reads just the bits it needs, so checks take about a second. |
 | **Local folder** | A folder of APKs on your Mac, or drag one onto the window. |
 
 ## FAQ
 
-**Sideline can't find my TV.** Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy & Security → Local Network and allow Sideline.
+**Sideline can't find my TV.** Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy & Security → Local Network and allow Sideline. If the Android SDK or Android Studio started adb first, Sideline offers to restart it so it can use the network itself.
 
 <details>
 <summary><strong>Does it need root, or a USB cable?</strong></summary>
@@ -168,7 +168,7 @@ Android only installs an update if it's signed by the same developer as the inst
 <details>
 <summary><strong>Is it safe?</strong></summary>
 <br>
-Sideline is signed with a Developer ID and notarized by Apple. Downloads use secure connections only and are verified against the checksums their source publishes, updates are checked to come from the same developer before they install, and Sideline's own updates are signed and checked before they're installed. Everything runs locally on your Mac: there are no accounts and no telemetry.
+Sideline is signed with a Developer ID and notarized by Apple. F-Droid repositories are checked against their signing keys, downloads use secure connections only and are verified against the checksums their source publishes, updates are checked to come from the same developer before they install, and Sideline's own updates are signed and checked before they're installed. Everything runs locally on your Mac: there are no accounts and no telemetry.
 </details>
 
 <details>
