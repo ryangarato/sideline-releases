@@ -346,7 +346,7 @@
           <div class="card reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg></div>
             <h3>Safe by design</h3>
-            <p>Checksums on every download, signer checks on updates, and an app notarized by Apple.</p>
+            <p>Secure downloads only, checksums on every F-Droid app, the developer checked before every update, and an app notarized by Apple.</p>
           </div>
           <div class="card reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="5" rx="1"/><path d="M4 8v11a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8"/><path d="M10 12h4"/></svg></div>
@@ -391,7 +391,7 @@
           <div class="card reveal">
             <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg></div>
             <h3>No dead-end updates</h3>
-            <p>Spots builds signed by a different developer before downloading, and picks one that will actually install.</p>
+            <p>Picks a build that will actually install, retries a failed install in one click, and flags phone-only apps the home screen won't show.</p>
           </div>
         </div>
       </div>
@@ -584,10 +584,11 @@
         <div class="faq">
           <details class="reveal"><summary>Does it need root or a USB cable?</summary><p>No. Sideline uses Android's built-in ADB over your Wi-Fi network. Nothing on your TV changes beyond the apps you choose to install.</p></details>
           <details class="reveal"><summary>Why can't some Play Store apps update from F-Droid?</summary><p>Android only installs an update signed by the same developer as the installed app. F-Droid builds many apps itself, so its versions are signed differently. Sideline explains this, remembers it, and prefers sources where developers sign their own builds.</p></details>
-          <details class="reveal"><summary>Is it safe?</summary><p>Sideline is signed with a Developer ID and notarized by Apple. Downloads are verified against their published checksums, and Sideline's own updates are signature-checked before they install. It runs entirely on your Mac, with no accounts and no telemetry.</p></details>
+          <details class="reveal"><summary>Is it safe?</summary><p>Sideline is signed with a Developer ID and notarized by Apple. Downloads use secure connections only and are verified against their published checksums, updates are checked to come from the same developer before they install, and Sideline's own updates are signature-checked before they install. It runs entirely on your Mac, with no accounts and no telemetry.</p></details>
           <details class="reveal"><summary>Do backups include my sign-ins and settings?</summary><p>No. Backups keep the app itself, so you can reinstall it on any TV, but not its data (sign-ins, settings, watch history). Android only lets you copy app data on rooted devices, which Sideline doesn't need or ask for.</p></details>
           <details class="reveal"><summary>Can it remove the apps that came with my TV?</summary><p>It can turn them off, which hides them and stops them running, but it never uninstalls them, so everything can be turned back on with one click. The home screen, keyboard, remote, Play services and settings are never offered.</p></details>
           <details class="reveal"><summary>Sideline can't find my TV. What should I check?</summary><p>Make sure the TV and your Mac are on the same network and ADB or Wireless debugging is on. On macOS 15 and later, check System Settings → Privacy &amp; Security → Local Network and make sure Sideline is allowed.</p></details>
+          <details class="reveal"><summary>I installed an app but can't find it on my TV.</summary><p>Some apps are made for phones and have no TV launcher icon, so the TV home screen doesn't show them even though they're installed. Sideline marks these "Not on home screen". You can still open them from Sideline's Installed page or from the TV's Settings → Apps.</p></details>
           <details class="reveal"><summary>Which TVs work?</summary><p>Anything running Android TV, Google TV or Fire OS with developer options: Sony, TCL, Hisense, Philips, Chromecast with Google TV, Nvidia Shield, every Fire TV Stick and Cube, and most Android TV boxes.</p></details>
           <details class="reveal"><summary>How much does it cost?</summary><p>Nothing. Sideline is free.</p></details>
         </div>

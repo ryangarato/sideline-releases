@@ -60,7 +60,7 @@
   <tr>
     <td valign="top">
       <h3>🔐 Safe by design</h3>
-      Every download is checked against its published checksum, and updates signed by a different developer are flagged before they can fail. Sideline itself is signed and notarized by Apple.
+      Downloads use secure (https) connections only, every F-Droid download is checked against its published checksum, and the developer of an update is checked before it installs over an app. Sideline itself is signed and notarized by Apple.
     </td>
     <td valign="top">
       <h3>📦 Drag and drop APKs</h3>
@@ -85,12 +85,18 @@
   </tr>
   <tr>
     <td valign="top">
-      <h3>📋 Set up a new TV <sup>New</sup></h3>
+      <h3>📋 Set up a new TV</h3>
       Copy a TV's apps and settings into a setup, then apply it to another TV: review the plan, then watch each step. Apps come from your backups first, then your sources; store-only apps open on the TV for a one-click install. Export setups to share them.
     </td>
     <td valign="top">
-      <h3>✨ Clean up <sup>New</sup></h3>
+      <h3>✨ Clean up</h3>
       See every app by size and clear all caches in one click. Turn off preinstalled apps you don't use from a list tagged Safe, Optional and Expert. They're turned off, never uninstalled, and the TV's essentials are never offered.
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🔁 Installs you can trust <sup>New</sup></h3>
+      Try a failed install again in one click. Phone-only apps that won't appear on the TV home screen are marked "Not on home screen". New sources show up in Discover and Updates straight away, each with its own status, and removing one can be undone.
     </td>
   </tr>
 </table>
@@ -162,13 +168,19 @@ Android only installs an update if it's signed by the same developer as the inst
 <details>
 <summary><strong>Is it safe?</strong></summary>
 <br>
-Sideline is signed with a Developer ID and notarized by Apple. Downloads are verified against the checksums their source publishes, and Sideline's own updates are signed and checked before they're installed. Everything runs locally on your Mac: there are no accounts and no telemetry.
+Sideline is signed with a Developer ID and notarized by Apple. Downloads use secure connections only and are verified against the checksums their source publishes, updates are checked to come from the same developer before they install, and Sideline's own updates are signed and checked before they're installed. Everything runs locally on your Mac: there are no accounts and no telemetry.
 </details>
 
 <details>
 <summary><strong>How does Sideline update itself?</strong></summary>
 <br>
 It checks this repository once a day (or when you choose <em>About → Check for updates</em>), downloads the new version, verifies its signature and restarts.
+</details>
+
+<details>
+<summary><strong>I installed an app but can't find it on my TV.</strong></summary>
+<br>
+Some apps are made for phones and have no TV launcher icon, so the TV home screen doesn't show them even though they're installed. Sideline marks these "Not on home screen". You can still open them from Sideline's Installed page or from the TV's Settings → Apps.
 </details>
 
 <details>
